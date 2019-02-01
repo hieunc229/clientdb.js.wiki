@@ -1,6 +1,9 @@
-IndexedDB is an in-browser database with slightly more advantages than other in-browser databases. For example more storage space, support more complex data structure. Although it APIs are complex to use.
+# ClientDB.js
 
 ClientDB.js is an interface for IndexedDB, provide reactive simple APIs, all requests return a promise.
+
+_(IndexedDB is an in-browser database with slightly more advantages than other in-browser databases. For example more storage space, support more complex data structure. But its APIs are complex to use)_
+
 
 ## Features:
 
